@@ -1,0 +1,1 @@
+Instrukcja obsługi, dane we/wy
