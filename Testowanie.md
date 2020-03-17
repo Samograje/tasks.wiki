@@ -1,0 +1,1 @@
+Opisać jak program był testowany
